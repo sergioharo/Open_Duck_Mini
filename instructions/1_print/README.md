@@ -1,6 +1,6 @@
 # Print guide
 
-You can find the `.stl` files under the `print/` directory at the root of this repo. 
+You can find the `.stl` files under the [parts](./parts) directory
 
 All the parts are printed in standard PLA with 15% infill, except for `foot_bottom_tpu.stl`, which is to be printed in TPU at 40% infill.
 
